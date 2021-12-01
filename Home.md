@@ -2,7 +2,7 @@
 
 ## 팀원 🙋‍♀️🙋‍♂️
 
-|신주영<br>[(juyeong)](https://github.com/juyeong-chungbuk)|김동용<br>[(kingyong9169)](https://github.com/kingyong9169)|김지인<br>[(jin0825)](https://github.com/jin0825)|오병욱<br>[(ohby00)](https://github.com/ohby00)|
+|황보경<br>[(정보통신공학부)]|권현서<br>[(컴퓨터공학부)]|김지인<br>[(jin0825)](https://github.com/jin0825)|오병욱<br>[(ohby00)](https://github.com/ohby00)|
 |------|---|---|---|
 
 ## 📒특강자료
