@@ -2,11 +2,11 @@
 
 ## 팀원 🙋‍♀️🙋‍♂️
 
-|황보경<br>[(정보통신공학부)]|권현서<br>[(컴퓨터공학부)]|김지인<br>[(jin0825)](https://github.com/jin0825)|오병욱<br>[(ohby00)](https://github.com/ohby00)|
-|------|---|---|---|
+|황보경<br>[정보통신공학부]|권현서<br>[컴퓨터공학부]|오병욱<br>[정보통신공학부]|이석희<br>[정보통신공학부]|최문형<br>[소프트웨어학부]|
+|------|---|---|---|----|
 
-## 📒특강자료
-* [특강자료](https://docs.google.com/presentation/d/1ARR0AB5UXRAVxH81W_jcvnOZjxKeQlf2XoK-knkEne0/edit#slide=id.p)
+## 📒GIT자료
+* [GIT자료](https://docs.google.com/presentation/d/1ARR0AB5UXRAVxH81W_jcvnOZjxKeQlf2XoK-knkEne0/edit#slide=id.p)
 
 ## 🐰역할🐹
 * [역할](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%F0%9F%90%B0%EC%97%AD%ED%95%A0%F0%9F%90%B9)
